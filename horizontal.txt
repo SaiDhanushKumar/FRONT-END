@@ -1,0 +1,40 @@
+<html>
+<head>
+<title>Horizantal Navigation Bar</title>
+<style>
+ul{
+list-style-type=none;
+margin:0;
+position:fixed;
+overflow:auto;
+width:25%;
+height:100%;
+pading:0;
+}
+li a{
+display=block;
+background-color:cement;
+color:balck:
+}
+li a =hover{
+background-color:blue;
+color:black;
+}
+</style>
+</head>
+<body>
+<ol>
+  <h><a href="file:///C:/Users/User/Desktop/front-end/horizontal.html">HOME</a></h>
+        <h><a href="file:///C:/Users/User/Desktop/front-end/resume-.html">ABOUT</a></h>
+        <h><a href="#">CONTACT</a></h>
+        <h><a href="file:///C:/Users/User/Desktop/front-end/LOGINPAGE.html">LOGIN</a></h>
+
+</ol>
+<p>welcome to the html pages</P>
+<p>welcome to the html pages</P>
+<p>welcome to the html pages</P>
+<p>welcome to the html pages</P>
+<p>welcome to the html pages</P>
+<div style="margin-left=25%;height=100%"></div>
+</body>
+</html>

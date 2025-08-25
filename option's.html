@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Navigation Bar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+   
+    ul {
+      list-style-type: none;
+      margin: 0;
+      padding: 0;
+      width: 220px;
+      height: 100vh;
+      position: fixed;
+      background-color: #f1f1f1;
+      overflow: auto;
+    }
+
+    li a {
+      display: block;
+      background-color: white;
+      color: black;
+      padding: 12px 16px;
+      text-decoration: none;
+      border-bottom: 1px solid #ccc;
+    }
+
+    li a:hover:not(.fixed) {
+      background-color: tomato;
+      color: white;
+    }
+
+    /* Main content */
+    .main-content {
+      margin-left: 220px; /* same as sidebar width */
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<select>
+
+<!-- Sidebar -->
+<ul>
+<option>  <li><a href="file:///C:/Users/User/Desktop/front-end/horizontal.html">HOME</a></li> </option>
+<option>  <li><a href="file:///C:/Users/User/Desktop/front-end/resume-.html">ABOUT ME</a></li> </option>
+<option>  <li><a href="#">CONTACT</a></li> </option>
+  <option><li><a href="file:///C:/Users/User/Desktop/front-end/LOGINPAGE.html">LOGIN</a></li> </option>
+</ul>
+</select>
+<!-- Main Content -->
+<div class="main-content">
+  <h2>Welcome</h2>
+  <p>
+    <strong>CSS Types:</strong><br/>
+    1) <strong>Inline</strong>: Style attribute used within a tag; specific to that tag.<br/>
+    2) <strong>Internal</strong>: Uses selectors such as tag name, ID, or class.<br/>
+    3) <strong>External</strong>: Defined in a separate .css file.<br/>
+    Example: `p { color: red; font-family: Tahoma; }`
+  </p>
+
+  <p>
+    <strong>Sample Page Description:</strong><br/>
+    A platform for managing social internships and community engagement.<br/>
+    Social Internship Dashboard. Please sign in to continue. ID Number. Password. Report Generator.
+  </p>
+</div>
+
+</body>
+</html>
